@@ -27,6 +27,6 @@
 ## Actividad en GitHub
 
 <p>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Joseachg&amp;show_icons=true&amp;locale=es&amp;hide_rank=true&amp;hide=stars,issues&amp;custom_title=Actividad%20en%20GitHub&amp;bg_color=171B33&amp;title_color=C3B3FF&amp;text_color=E1E8FF&amp;icon_color=6CE6D4&amp;border_color=504A75" alt="Resumen de actividad pública en GitHub">
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Joseachg&amp;locale=es&amp;background=171B33&amp;border=504A75&amp;ring=B09BFF&amp;fire=6CE6D4&amp;currStreakLabel=C3B3FF&amp;currStreakNum=E1E8FF&amp;sideNums=E1E8FF&amp;sideLabels=E1E8FF&amp;dates=B9C2E8&amp;hide_longest_streak=true" alt="Contribuciones y racha de actividad en GitHub">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Joseachg&amp;show_icons=true&amp;locale=es&amp;hide_rank=true&amp;hide=stars,issues&amp;custom_title=Actividad%20en%20GitHub&amp;bg_color=171B33&amp;title_color=C3B3FF&amp;text_color=E1E8FF&amp;icon_color=6CE6D4&amp;border_color=504A75&amp;card_width=450" alt="Resumen de actividad pública en GitHub">
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Joseachg&amp;locale=es&amp;background=171B33&amp;border=504A75&amp;ring=B09BFF&amp;fire=6CE6D4&amp;currStreakLabel=C3B3FF&amp;currStreakNum=E1E8FF&amp;sideNums=E1E8FF&amp;sideLabels=E1E8FF&amp;dates=B9C2E8&amp;hide_total_contributions=true&amp;card_width=528&amp;card_height=170" alt="Racha actual y racha más larga de contribuciones en GitHub">
 </p>
